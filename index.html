@@ -61,6 +61,7 @@
   .hero .ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
   .hero .photo{aspect-ratio:4/5;min-height:320px;background:#2a2410}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2b2e36}
+  .hero .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0}
   .stat{padding:1.6rem 1rem;border-right:1px solid #2b2e36}
   .stat:last-child{border-right:0}
   .stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:2.2rem;color:#fff}
@@ -140,7 +141,7 @@
     nav ul.open{display:flex}
     .menu-btn{display:block}
     .nav .btn-primary{display:none}
-    .hero .wrap,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .hero .wrap:not(.stats),.about-grid,.contact-grid{grid-template-columns:1fr}
     .hero .photo{aspect-ratio:16/9;min-height:0}
     .cards,.gallery,.why-grid{grid-template-columns:1fr 1fr}
     .cards>:last-child:nth-child(odd),.why-grid>:last-child:nth-child(odd){grid-column:1/-1}
@@ -150,7 +151,7 @@
     .gallery{grid-template-columns:1fr 1fr;gap:.6rem}
     .gallery .ph-block{padding:.6rem}
     .gallery .ph-block span{font-size:.7rem;padding:.2rem .45rem}
-    .hero .wrap{padding:3.5rem 0 2.5rem}
+    .hero .wrap:not(.stats){padding:3.5rem 0 2.5rem}
     .stat{padding:1rem .5rem}
     .stat b{font-size:1.4rem}
     .stat span{font-size:.66rem;letter-spacing:.06em;display:block;line-height:1.35}
